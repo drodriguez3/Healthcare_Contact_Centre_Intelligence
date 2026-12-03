@@ -1,0 +1,7 @@
+# IronGate | Bupa contact centre intelligence
+Independent synthetic demonstration, not endorsed by Bupa. Public rationale: https://www.snowflake.com/en/customers/all-customers/case-study/bupa/
+
+## Run
+Python 3.11 or 3.12 recommended. Create a virtual environment, install requirements.txt, then run `python -m streamlit run app.py`. On Streamlit Community Cloud use app.py as entry point. No secrets needed.
+
+300,000 synthetic interactions, 100,000 possible customer IDs, 500 possible agent IDs, 10 centres, 25 topics, 730 days. 50 fictional guidance entries (two templates per topic). First 50,000 interactions support on-demand template transcripts; no separate audio corpus. Three actual models: two post-call logistic regressions with chronological split and 30-day gap, and TF-IDF logistic routing trained on 100 utterances and evaluated on 50 distinct template utterances. Routing evaluation is deliberately simple and not representative of real language. Risk outcomes are generated independently per interaction, not derived from linked future customer events. No customer-disjoint validation. See validation.csv for computed results. No live Cortex, LLM, real policies, clinical triage, or production access controls. Do not enter real customer information. Human review required. ROI is illustrative. GDIT relationship and international contracting clearance remain unverified; obtain clearance before external outreach.

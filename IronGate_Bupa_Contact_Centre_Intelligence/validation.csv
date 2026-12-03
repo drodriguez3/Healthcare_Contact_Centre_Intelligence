@@ -1,0 +1,6 @@
+model,metric,score,baseline
+repeat,ROC AUC,0.7507394728001198,0.5
+repeat,Brier (lower better),0.12030924398994995,0.139001629707875
+escalation,ROC AUC,0.7632118572406804,0.5
+escalation,Brier (lower better),0.09737473580012408,0.11196149796096597
+routing,Held-out template accuracy,1.0,0.04
